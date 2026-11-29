@@ -180,6 +180,23 @@
 								],
 								"scriptBlockExecutionTimeout": "02:00:00"
 							}
+						},
+						{
+							"name": "Update Pipeline as Fail",
+							"type": "Fail",
+							"dependsOn": [
+								{
+									"activity": "Silver to gold",
+									"dependencyConditions": [
+										"Failed"
+									]
+								}
+							],
+							"userProperties": [],
+							"typeProperties": {
+								"message": "Gold Notebook Pipeline Failed",
+								"errorCode": "500"
+							}
 						}
 					]
 				}
