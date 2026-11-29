@@ -51,7 +51,7 @@
 					"isSequential": false,
 					"activities": [
 						{
-							"name": "Ingest from bronze to silver",
+							"name": "Ingest from source to silver",
 							"type": "ExecutePipeline",
 							"dependsOn": [
 								{
@@ -117,7 +117,7 @@
 							"type": "Script",
 							"dependsOn": [
 								{
-									"activity": "Ingest from bronze to silver",
+									"activity": "Ingest from source to silver",
 									"dependencyConditions": [
 										"Failed"
 									]
