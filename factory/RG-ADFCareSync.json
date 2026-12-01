@@ -1,0 +1,12 @@
+{
+	"name": "RG-ADFCareSync",
+	"properties": {
+		"globalParameters": {
+			"email_receipient": {
+				"type": "string",
+				"value": "stutichouhan55950@gmail.com"
+			}
+		}
+	},
+	"location": "eastus"
+}
