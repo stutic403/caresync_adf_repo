@@ -1155,7 +1155,7 @@
 						"typeProperties": {
 							"variableName": "email_subject",
 							"value": {
-								"value": "@concat(\n    pipeline().globalParameters.env,\n    ' | ',\n    if(\n        greater(activity('Check overall Status value').output.count, 0),\n        'FAILED',\n        'SUCCESS'\n    ),\n    ' | CARESYNC MASTER RUN'\n)",
+								"value": "@concat(\n    pipeline().globalParameters.env,\n    ' | ',\n    if(\n        greater(activity('Check overall Status value').output.value[0].count, 0),\n        'FAILED',\n        'SUCCESS'\n    ),\n    ' | CARESYNC MASTER RUN'\n)",
 								"type": "Expression"
 							}
 						}
